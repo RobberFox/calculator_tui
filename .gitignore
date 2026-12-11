@@ -1,0 +1,50 @@
+# === Out-of-source build directories ===
+build/
+cmake-build-*/
+out/
+
+# === CMake generated files ===
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+_CPack_Packages/
+CMakeUserPresets.json
+
+# === C compiled object files & precompiled headers ===
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+*.gch
+*.pch
+*.d
+
+# === Libraries & archives ===
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# === Executables & debug symbols ===
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+*.dSYM/
+*.pdb
+*.ilk
